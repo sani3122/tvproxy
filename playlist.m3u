@@ -1,103 +1,13 @@
 #EXTM3U
 # playlist : soccersurge + multi-source (verified, soccer + tennis)
-# generated: 2026-12-03 01:12 UTC
-# streams  : 11
+# generated: 2026-12-04 01:52 UTC
+# streams  : 1
 
-#EXTINF:-1 tvg-name="Bahia vs Atlético-MG | LIVE | 03/12/2026 [Shd247]" tvg-logo="" tvg-id="Live.Event.us" group-title="Brazilian Série A",Bahia vs Atlético-MG | LIVE | 03/12/2026 [Shd247]
+#EXTINF:-1 tvg-name="Monterrey vs Guadalajara | 10:00 | 04/12/2026 [Shd247]" tvg-logo="" tvg-id="Live.Event.us" group-title="Liga MX",Monterrey vs Guadalajara | 10:00 | 04/12/2026 [Shd247]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTVLCOPT:http-origin=https://xstream.st
-#EXTVLCOPT:http-cookie=session_id=8523009103527747; __cf_bm=7qDBVg9KYOq_qAv6QE4PeblM.12i1D32kVGQyf.0i.o-1796259356.6506648-1.0.1.1-oXIpicbp_pBlREgCr.H04TsPPgjSl74O5HIAVrzXpe5D.NYDc9p_o5hSc3TowFm2PscDbne6Y2_ymhrT7.1EyfjgZwxQ7pkk8vAhh6jWRkt2kMCqf.Nrixe0_iTpocx.; co_a88998c22491bbbd8fb84cd66c408d81_223=1; __cf_bm=gqkdNcPj9UcupGfFulZqkOvP6ffl3R3RQMX30MGmoDU-1796259356.596204-1.0.1.1-WKjxIjR7hxUWRvPjrdIFRg6bJJYcj7fD6yTBmgYr_mGi.ueFSVhSA92D24VQKojS_Dk.G5JT7XA9ZVMXTljj6KrN87C3fL8jiabXhYcP7nqnPeCZoURErEIkJKiEAvF1; co_9550628a735673579133e6612a3c4ab7_223=1; co_f87e1bd365913f351915dc8db7c5d6f5_223=1
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://xstream.st/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://xstream.st&Cookie=session_id=8523009103527747; __cf_bm=7qDBVg9KYOq_qAv6QE4PeblM.12i1D32kVGQyf.0i.o-1796259356.6506648-1.0.1.1-oXIpicbp_pBlREgCr.H04TsPPgjSl74O5HIAVrzXpe5D.NYDc9p_o5hSc3TowFm2PscDbne6Y2_ymhrT7.1EyfjgZwxQ7pkk8vAhh6jWRkt2kMCqf.Nrixe0_iTpocx.; co_a88998c22491bbbd8fb84cd66c408d81_223=1; __cf_bm=gqkdNcPj9UcupGfFulZqkOvP6ffl3R3RQMX30MGmoDU-1796259356.596204-1.0.1.1-WKjxIjR7hxUWRvPjrdIFRg6bJJYcj7fD6yTBmgYr_mGi.ueFSVhSA92D24VQKojS_Dk.G5JT7XA9ZVMXTljj6KrN87C3fL8jiabXhYcP7nqnPeCZoURErEIkJKiEAvF1; co_9550628a735673579133e6612a3c4ab7_223=1; co_f87e1bd365913f351915dc8db7c5d6f5_223=1
-#EXTHTTP:Referer: https://xstream.st/|Origin: https://xstream.st|Cookie: session_id=8523009103527747; __cf_bm=7qDBVg9KYOq_qAv6QE4PeblM.12i1D32kVGQyf.0i.o-1796259356.6506648-1.0.1.1-oXIpicbp_pBlREgCr.H04TsPPgjSl74O5HIAVrzXpe5D.NYDc9p_o5hSc3TowFm2PscDbne6Y2_ymhrT7.1EyfjgZwxQ7pkk8vAhh6jWRkt2kMCqf.Nrixe0_iTpocx.; co_a88998c22491bbbd8fb84cd66c408d81_223=1; __cf_bm=gqkdNcPj9UcupGfFulZqkOvP6ffl3R3RQMX30MGmoDU-1796259356.596204-1.0.1.1-WKjxIjR7hxUWRvPjrdIFRg6bJJYcj7fD6yTBmgYr_mGi.ueFSVhSA92D24VQKojS_Dk.G5JT7XA9ZVMXTljj6KrN87C3fL8jiabXhYcP7nqnPeCZoURErEIkJKiEAvF1; co_9550628a735673579133e6612a3c4ab7_223=1; co_f87e1bd365913f351915dc8db7c5d6f5_223=1
-https://edge1.candyshop.st/live3/streamhd3/index.m3u8?st=qo9zq8noi-SDtw9ztlcI5w&e=1796270159
-
-#EXTINF:-1 tvg-name="New England Revolution vs Philadelphia Union | LIVE | 03/12/2026 [Hdstreamcast]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",New England Revolution vs Philadelphia Union | LIVE | 03/12/2026 [Hdstreamcast]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#EXTVLCOPT:http-cookie=co_66498e6dd4725dd00ecdd3b1151ef290_223=1; __cf_bm=w80mIdT04QW2wpHQxf8gIr1Fs.5iiF3yKr0MwZtpqjA-1796259696.877355-1.0.1.1-jlTgvv.ouBAeECtf6egfpZJwbBFHWv0skWOdVXLkA0qEYHiPJpHAyNsF8XOwhdRe55tx0LW_at0On.lYPSmNcDa9lW6YQfMOLFgOr4eyeGf8xCud2YdV1Dt5VHfyzL5G; co_bedd1fe139b03b8cc89163f247668a22_223=1
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://matchli.st&Cookie=co_66498e6dd4725dd00ecdd3b1151ef290_223=1; __cf_bm=w80mIdT04QW2wpHQxf8gIr1Fs.5iiF3yKr0MwZtpqjA-1796259696.877355-1.0.1.1-jlTgvv.ouBAeECtf6egfpZJwbBFHWv0skWOdVXLkA0qEYHiPJpHAyNsF8XOwhdRe55tx0LW_at0On.lYPSmNcDa9lW6YQfMOLFgOr4eyeGf8xCud2YdV1Dt5VHfyzL5G; co_bedd1fe139b03b8cc89163f247668a22_223=1
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st|Cookie: co_66498e6dd4725dd00ecdd3b1151ef290_223=1; __cf_bm=w80mIdT04QW2wpHQxf8gIr1Fs.5iiF3yKr0MwZtpqjA-1796259696.877355-1.0.1.1-jlTgvv.ouBAeECtf6egfpZJwbBFHWv0skWOdVXLkA0qEYHiPJpHAyNsF8XOwhdRe55tx0LW_at0On.lYPSmNcDa9lW6YQfMOLFgOr4eyeGf8xCud2YdV1Dt5VHfyzL5G; co_bedd1fe139b03b8cc89163f247668a22_223=1
-https://hls.lshls.st/secure_hls.php?path=ae48836381ea1dc4e923da3a418649bb%2Findex.m3u8&e=1796261499&sig=XFg8YNgnmkySYAGwI43DUpQmPn93JZbw9YuFE2SMoiY&v=1796259699-9000
-
-#EXTINF:-1 tvg-name="New England Revolution vs Philadelphia Union | LIVE | 03/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",New England Revolution vs Philadelphia Union | LIVE | 03/12/2026 [Iohit]
-#EXTVLCOPT:http-referrer=https://imbeds.ch/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-origin=https://imbeds.ch
-#EXTVLCOPT:http-cookie=session_id=8603646616541333
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbeds.ch/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://imbeds.ch&Cookie=session_id=8603646616541333
-#EXTHTTP:Referer: https://imbeds.ch/|Origin: https://imbeds.ch|Cookie: session_id=8603646616541333
-https://saltext.ch:8443/s/OnVhqCUWy93Nh1DekjeZ6g/1796281344/Union/index.m3u8
-
-#EXTINF:-1 tvg-name="New England Revolution vs Philadelphia Union | LIVE | 03/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",New England Revolution vs Philadelphia Union | LIVE | 03/12/2026 [Iohit] #2
-#EXTVLCOPT:http-referrer=https://imbeds.ch/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-origin=https://imbeds.ch
-#EXTVLCOPT:http-cookie=session_id=8603646616541333
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbeds.ch/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://imbeds.ch&Cookie=session_id=8603646616541333
-#EXTHTTP:Referer: https://imbeds.ch/|Origin: https://imbeds.ch|Cookie: session_id=8603646616541333
-https://saltext.ch:8443/s/lKBEp1Wg3PNPqxq13PSdyA/1796281348/Union/index.m3u8
-
-#EXTINF:-1 tvg-name="New England Revolution vs Philadelphia Union | LIVE | 03/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",New England Revolution vs Philadelphia Union | LIVE | 03/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#EXTVLCOPT:http-cookie=co_f7139bd44eb86fbaebe9c4f35dd2277f_223=1; __cf_bm=QQPJC5g2AY3zDr2spkxB0fvke9bXRk4.fgnxGSJ3wt4-1796259755.5459263-1.0.1.1-APupM7Ee4JnVUMgF9IL9vc9ikW1z31YU3CmeYBx1uYBrrwdLiCiirY6j2Q8iPPASdqJcD2CTXAqbGWaV1a2ZrTrLruZnEMpT4ZrxtvgZVO8VjIVCPpa_D06xdtsJ3j2u; co_a3becaf5b96763dea9210179ec09cb4d_223=1; co_006c14cf5868e8a26e71d89a07c06602_223=1; co_550b309f45dff70d1606bbf4eab2d115_223=1
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://matchli.st&Cookie=co_f7139bd44eb86fbaebe9c4f35dd2277f_223=1; __cf_bm=QQPJC5g2AY3zDr2spkxB0fvke9bXRk4.fgnxGSJ3wt4-1796259755.5459263-1.0.1.1-APupM7Ee4JnVUMgF9IL9vc9ikW1z31YU3CmeYBx1uYBrrwdLiCiirY6j2Q8iPPASdqJcD2CTXAqbGWaV1a2ZrTrLruZnEMpT4ZrxtvgZVO8VjIVCPpa_D06xdtsJ3j2u; co_a3becaf5b96763dea9210179ec09cb4d_223=1; co_006c14cf5868e8a26e71d89a07c06602_223=1; co_550b309f45dff70d1606bbf4eab2d115_223=1
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st|Cookie: co_f7139bd44eb86fbaebe9c4f35dd2277f_223=1; __cf_bm=QQPJC5g2AY3zDr2spkxB0fvke9bXRk4.fgnxGSJ3wt4-1796259755.5459263-1.0.1.1-APupM7Ee4JnVUMgF9IL9vc9ikW1z31YU3CmeYBx1uYBrrwdLiCiirY6j2Q8iPPASdqJcD2CTXAqbGWaV1a2ZrTrLruZnEMpT4ZrxtvgZVO8VjIVCPpa_D06xdtsJ3j2u; co_a3becaf5b96763dea9210179ec09cb4d_223=1; co_006c14cf5868e8a26e71d89a07c06602_223=1; co_550b309f45dff70d1606bbf4eab2d115_223=1
-https://hls.lshls.st/secure_hls.php?path=ae48836381ea1dc4e923da3a418649bb%2Findex.m3u8&e=1796261557&sig=NhtecPA9fXmReRcwUwtUrn34IhN1rH3ICbqB6gI19oA&v=1796259757-1496
-
-#EXTINF:-1 tvg-name="St. Louis City SC vs LAFC | 08:30 | 03/12/2026 [Hdstreamcast]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",St. Louis City SC vs LAFC | 08:30 | 03/12/2026 [Hdstreamcast]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#EXTVLCOPT:http-cookie=co_66498e6dd4725dd00ecdd3b1151ef290_223=1; __cf_bm=6FnPVylYKAT_bvgl0jyfGNfFR11e0SkzwN.zVQ52rYg-1796259910.6892858-1.0.1.1-mfZUbazbvqTGFaPSY5TRrI8gVRfJ9kP2AjxyDfrvrlQ2TmDQ.ZsP2d2f1f8SjAJ3vGeqwGw9NGwE4oaRGVlybSRYVcKia6991v30YrSjDc7GIXWSLNRIF0vAOTflDShc; co_bedd1fe139b03b8cc89163f247668a22_223=1
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://matchli.st&Cookie=co_66498e6dd4725dd00ecdd3b1151ef290_223=1; __cf_bm=6FnPVylYKAT_bvgl0jyfGNfFR11e0SkzwN.zVQ52rYg-1796259910.6892858-1.0.1.1-mfZUbazbvqTGFaPSY5TRrI8gVRfJ9kP2AjxyDfrvrlQ2TmDQ.ZsP2d2f1f8SjAJ3vGeqwGw9NGwE4oaRGVlybSRYVcKia6991v30YrSjDc7GIXWSLNRIF0vAOTflDShc; co_bedd1fe139b03b8cc89163f247668a22_223=1
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st|Cookie: co_66498e6dd4725dd00ecdd3b1151ef290_223=1; __cf_bm=6FnPVylYKAT_bvgl0jyfGNfFR11e0SkzwN.zVQ52rYg-1796259910.6892858-1.0.1.1-mfZUbazbvqTGFaPSY5TRrI8gVRfJ9kP2AjxyDfrvrlQ2TmDQ.ZsP2d2f1f8SjAJ3vGeqwGw9NGwE4oaRGVlybSRYVcKia6991v30YrSjDc7GIXWSLNRIF0vAOTflDShc; co_bedd1fe139b03b8cc89163f247668a22_223=1
-https://hls.lshls.st/secure_hls.php?path=c0848baa0fff7dcc32acb6e770f6cfc4%2Findex.m3u8&e=1796261712&sig=e75eXx4dA9jlJ5IOexyC_OlD4ity9cc8R3RYXSQYfC0&v=1796259912-1028
-
-#EXTINF:-1 tvg-name="St. Louis City SC vs LAFC | 08:30 | 03/12/2026 [Iohit]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",St. Louis City SC vs LAFC | 08:30 | 03/12/2026 [Iohit]
-#EXTVLCOPT:http-referrer=https://imbeds.ch/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-origin=https://imbeds.ch
-#EXTVLCOPT:http-cookie=session_id=5951932656816243
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbeds.ch/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://imbeds.ch&Cookie=session_id=5951932656816243
-#EXTHTTP:Referer: https://imbeds.ch/|Origin: https://imbeds.ch|Cookie: session_id=5951932656816243
-https://saltext.ch:8443/s/9sF8xDyZ39DHF9ckK7wVfw/1796281558/Louis/index.m3u8
-
-#EXTINF:-1 tvg-name="St. Louis City SC vs LAFC | 08:30 | 03/12/2026 [Iohit] #2" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",St. Louis City SC vs LAFC | 08:30 | 03/12/2026 [Iohit] #2
-#EXTVLCOPT:http-referrer=https://imbeds.ch/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-origin=https://imbeds.ch
-#EXTVLCOPT:http-cookie=session_id=5951932656816243
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://imbeds.ch/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://imbeds.ch&Cookie=session_id=5951932656816243
-#EXTHTTP:Referer: https://imbeds.ch/|Origin: https://imbeds.ch|Cookie: session_id=5951932656816243
-https://saltext.ch:8443/s/-8WutSzp1gqmAGliUbtkfw/1796281562/Louis/index.m3u8
-
-#EXTINF:-1 tvg-name="St. Louis City SC vs LAFC | 08:30 | 03/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",St. Louis City SC vs LAFC | 08:30 | 03/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#EXTVLCOPT:http-cookie=co_f7139bd44eb86fbaebe9c4f35dd2277f_223=1; co_a3becaf5b96763dea9210179ec09cb4d_223=1; co_006c14cf5868e8a26e71d89a07c06602_223=1; __cf_bm=zGhFZLGaOECNeE8hIHUoYnOFt6jEioYCVuJcmwT3SXg-1796259969.0664883-1.0.1.1-YKc5Lp_Hc_zFNR.01ga8ASyoJlZP4xNQ.opHBinNaTzOl85RfqCKXfbYwvsbfth6vz1EHeCvff3vvT41uzBHnqXsrzXEa5rMgX1RMN_B_BZJDoIWg8mmgac5tTxTDJwg; co_550b309f45dff70d1606bbf4eab2d115_223=1
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://matchli.st&Cookie=co_f7139bd44eb86fbaebe9c4f35dd2277f_223=1; co_a3becaf5b96763dea9210179ec09cb4d_223=1; co_006c14cf5868e8a26e71d89a07c06602_223=1; __cf_bm=zGhFZLGaOECNeE8hIHUoYnOFt6jEioYCVuJcmwT3SXg-1796259969.0664883-1.0.1.1-YKc5Lp_Hc_zFNR.01ga8ASyoJlZP4xNQ.opHBinNaTzOl85RfqCKXfbYwvsbfth6vz1EHeCvff3vvT41uzBHnqXsrzXEa5rMgX1RMN_B_BZJDoIWg8mmgac5tTxTDJwg; co_550b309f45dff70d1606bbf4eab2d115_223=1
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st|Cookie: co_f7139bd44eb86fbaebe9c4f35dd2277f_223=1; co_a3becaf5b96763dea9210179ec09cb4d_223=1; co_006c14cf5868e8a26e71d89a07c06602_223=1; __cf_bm=zGhFZLGaOECNeE8hIHUoYnOFt6jEioYCVuJcmwT3SXg-1796259969.0664883-1.0.1.1-YKc5Lp_Hc_zFNR.01ga8ASyoJlZP4xNQ.opHBinNaTzOl85RfqCKXfbYwvsbfth6vz1EHeCvff3vvT41uzBHnqXsrzXEa5rMgX1RMN_B_BZJDoIWg8mmgac5tTxTDJwg; co_550b309f45dff70d1606bbf4eab2d115_223=1
-https://hls.lshls.st/secure_hls.php?path=c0848baa0fff7dcc32acb6e770f6cfc4%2Findex.m3u8&e=1796261770&sig=Mo4ymdqygYev4YQmAYIR9HRYznttBb9Ruo83EmLqZ2I&v=1796259970-4666
-
-#EXTINF:-1 tvg-name="San Jose Earthquakes vs Houston Dynamo FC | 10:00 | 03/12/2026 [Hdstreamcast]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",San Jose Earthquakes vs Houston Dynamo FC | 10:00 | 03/12/2026 [Hdstreamcast]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#EXTVLCOPT:http-cookie=co_66498e6dd4725dd00ecdd3b1151ef290_223=1; __cf_bm=TE6utlVLgpPwjmKZegoNbJIIMkUUqmFE1mXYs4hBaLo-1796260245.3014607-1.0.1.1-T07KKXujDd0u.eXREo6fhMDj0ZkLBqseUesrQr7XbzsQx9sTezcTQLCvHgJyIOVVgAGQMiDBFtXsypdStReRTRIvb4l9VFVt_Oqh5R.M_Z2cc82GxuzUUOR97quPnyyc; co_bedd1fe139b03b8cc89163f247668a22_223=1
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://matchli.st&Cookie=co_66498e6dd4725dd00ecdd3b1151ef290_223=1; __cf_bm=TE6utlVLgpPwjmKZegoNbJIIMkUUqmFE1mXYs4hBaLo-1796260245.3014607-1.0.1.1-T07KKXujDd0u.eXREo6fhMDj0ZkLBqseUesrQr7XbzsQx9sTezcTQLCvHgJyIOVVgAGQMiDBFtXsypdStReRTRIvb4l9VFVt_Oqh5R.M_Z2cc82GxuzUUOR97quPnyyc; co_bedd1fe139b03b8cc89163f247668a22_223=1
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st|Cookie: co_66498e6dd4725dd00ecdd3b1151ef290_223=1; __cf_bm=TE6utlVLgpPwjmKZegoNbJIIMkUUqmFE1mXYs4hBaLo-1796260245.3014607-1.0.1.1-T07KKXujDd0u.eXREo6fhMDj0ZkLBqseUesrQr7XbzsQx9sTezcTQLCvHgJyIOVVgAGQMiDBFtXsypdStReRTRIvb4l9VFVt_Oqh5R.M_Z2cc82GxuzUUOR97quPnyyc; co_bedd1fe139b03b8cc89163f247668a22_223=1
-https://hls.lshls.st/secure_hls.php?path=ae48836381ea1dc4e923da3a418649bb%2Findex.m3u8&e=1796262047&sig=LRoGQ1nFf1kIZTOYzvfc0omrk7TlZNp3tMM7ybGGyNc&v=1796260247-2429
-
-#EXTINF:-1 tvg-name="San Jose Earthquakes vs Houston Dynamo FC | 10:00 | 03/12/2026 [Bally-sports]" tvg-logo="" tvg-id="Live.Event.us" group-title="MLS",San Jose Earthquakes vs Houston Dynamo FC | 10:00 | 03/12/2026 [Bally-sports]
-#EXTVLCOPT:http-referrer=https://matchli.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-origin=https://matchli.st
-#EXTVLCOPT:http-cookie=co_f7139bd44eb86fbaebe9c4f35dd2277f_223=1; co_a3becaf5b96763dea9210179ec09cb4d_223=1; co_006c14cf5868e8a26e71d89a07c06602_223=1; __cf_bm=L7U2xlJIajcnJpXKwFtzqb7ax6Zi8M0k5X07xPAAQLw-1796260302.9016201-1.0.1.1-z2L5l4KcSwq9NsqzHRv3g0ClYoRefNVIF0_ZknwD.fGQuOLKVbOGLqlvUZ3QTZuLhZplKdRRwiSWalLSUFYXWmC2apsnVEFvMwUpCk7DwCr1RGEF8YfbGzRkjqrMlp4S; co_550b309f45dff70d1606bbf4eab2d115_223=1
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://matchli.st/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://matchli.st&Cookie=co_f7139bd44eb86fbaebe9c4f35dd2277f_223=1; co_a3becaf5b96763dea9210179ec09cb4d_223=1; co_006c14cf5868e8a26e71d89a07c06602_223=1; __cf_bm=L7U2xlJIajcnJpXKwFtzqb7ax6Zi8M0k5X07xPAAQLw-1796260302.9016201-1.0.1.1-z2L5l4KcSwq9NsqzHRv3g0ClYoRefNVIF0_ZknwD.fGQuOLKVbOGLqlvUZ3QTZuLhZplKdRRwiSWalLSUFYXWmC2apsnVEFvMwUpCk7DwCr1RGEF8YfbGzRkjqrMlp4S; co_550b309f45dff70d1606bbf4eab2d115_223=1
-#EXTHTTP:Referer: https://matchli.st/|Origin: https://matchli.st|Cookie: co_f7139bd44eb86fbaebe9c4f35dd2277f_223=1; co_a3becaf5b96763dea9210179ec09cb4d_223=1; co_006c14cf5868e8a26e71d89a07c06602_223=1; __cf_bm=L7U2xlJIajcnJpXKwFtzqb7ax6Zi8M0k5X07xPAAQLw-1796260302.9016201-1.0.1.1-z2L5l4KcSwq9NsqzHRv3g0ClYoRefNVIF0_ZknwD.fGQuOLKVbOGLqlvUZ3QTZuLhZplKdRRwiSWalLSUFYXWmC2apsnVEFvMwUpCk7DwCr1RGEF8YfbGzRkjqrMlp4S; co_550b309f45dff70d1606bbf4eab2d115_223=1
-https://hls.lshls.st/secure_hls.php?path=ae48836381ea1dc4e923da3a418649bb%2Findex.m3u8&e=1796262104&sig=K5clOYauTgUaBklNlou2ksu62xRuLt-qEc66vq9Fz4E&v=1796260304-8614
+#EXTVLCOPT:http-cookie=__cf_bm=yNZDtVMA9uohn6T_of6rAUvQK8YrZ8lqKP6jqG1F0fY-1796349136.197544-1.0.1.1-_LoRqFDIMasraa4AUUqniiqVVUAplHalmouBgtU._axdEvAlfABV54p3mYPd9MBuuJe5hfKQWGc5XnXois8xgrL0k3IXDZU8rO1Z1qG0M79yQfca_a4JITBfhFL9OPfp; co_a88998c22491bbbd8fb84cd66c408d81_223=1; __cf_bm=qF4VNGmRSIfinFEgtRBT9d4tzw5lMv4ON0EhqD4j8wE-1796349136.3861878-1.0.1.1-_8MRGjgW9fYqQcCZY5c8g8Tj.m6cIEH8r2O5Zuo4K4U5XnauCEmLAqDOzC_6RYl2VDlnAunKMKzE0ZI1n3SmDVajRIFYKS4FrIzy4NdCrnnd3yNEAf7lkXwNGlsM_uWk; co_9550628a735673579133e6612a3c4ab7_223=1; co_f87e1bd365913f351915dc8db7c5d6f5_223=1; session_id=1927270711974997
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://xstream.st/&User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0&Origin=https://xstream.st&Cookie=__cf_bm=yNZDtVMA9uohn6T_of6rAUvQK8YrZ8lqKP6jqG1F0fY-1796349136.197544-1.0.1.1-_LoRqFDIMasraa4AUUqniiqVVUAplHalmouBgtU._axdEvAlfABV54p3mYPd9MBuuJe5hfKQWGc5XnXois8xgrL0k3IXDZU8rO1Z1qG0M79yQfca_a4JITBfhFL9OPfp; co_a88998c22491bbbd8fb84cd66c408d81_223=1; __cf_bm=qF4VNGmRSIfinFEgtRBT9d4tzw5lMv4ON0EhqD4j8wE-1796349136.3861878-1.0.1.1-_8MRGjgW9fYqQcCZY5c8g8Tj.m6cIEH8r2O5Zuo4K4U5XnauCEmLAqDOzC_6RYl2VDlnAunKMKzE0ZI1n3SmDVajRIFYKS4FrIzy4NdCrnnd3yNEAf7lkXwNGlsM_uWk; co_9550628a735673579133e6612a3c4ab7_223=1; co_f87e1bd365913f351915dc8db7c5d6f5_223=1; session_id=1927270711974997
+#EXTHTTP:Referer: https://xstream.st/|Origin: https://xstream.st|Cookie: __cf_bm=yNZDtVMA9uohn6T_of6rAUvQK8YrZ8lqKP6jqG1F0fY-1796349136.197544-1.0.1.1-_LoRqFDIMasraa4AUUqniiqVVUAplHalmouBgtU._axdEvAlfABV54p3mYPd9MBuuJe5hfKQWGc5XnXois8xgrL0k3IXDZU8rO1Z1qG0M79yQfca_a4JITBfhFL9OPfp; co_a88998c22491bbbd8fb84cd66c408d81_223=1; __cf_bm=qF4VNGmRSIfinFEgtRBT9d4tzw5lMv4ON0EhqD4j8wE-1796349136.3861878-1.0.1.1-_8MRGjgW9fYqQcCZY5c8g8Tj.m6cIEH8r2O5Zuo4K4U5XnauCEmLAqDOzC_6RYl2VDlnAunKMKzE0ZI1n3SmDVajRIFYKS4FrIzy4NdCrnnd3yNEAf7lkXwNGlsM_uWk; co_9550628a735673579133e6612a3c4ab7_223=1; co_f87e1bd365913f351915dc8db7c5d6f5_223=1; session_id=1927270711974997
+https://candyshop.st/live3/streamhd5/index.m3u8?st=pcXEcjujWzQ5HdiptcDqdw&e=1796359940
